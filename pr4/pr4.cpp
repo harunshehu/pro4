@@ -20,10 +20,44 @@ int Food()
     return zgjedhja1;
 
 }
+float Parate(int ushqimi)
+{
+	float cmimi = 0;
+	float pagesa = 0;
+	if (ushqimi == 1)
+	{
+		cmimi = 5;
+	}
+	else if (ushqimi == 2)
+	{
+		cmimi = 3.5;
+	}
+	else if (ushqimi == 3)
+	{
+		cmimi = 4;
+	}
+	else if (ushqimi == 4)
+	{
+		cmimi = 6.5;
+	}
+	cout << "Vendosni pagesen: ";
+	cin >> pagesa;
+	if (pagesa < cmimi)
+	{
+		while (pagesa < cmimi)
+		{
+			cout << "Pagesa eshte e pamjaftueshme. Vendosni nje shume me te madhe: ";
+			cin >> pagesa;
+		}
+	}
+	return pagesa - cmimi;
+
+}
 int main()
 {
     int zgjedhja = Food();
-    cout << zgjedhja;
+	float kusuri = Parate(zgjedhja);
+    cout <<"Kusuri juaj eshte: "<< kusuri<<endl;
 }
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
 // Debug program: F5 or Debug > Start Debugging menu
