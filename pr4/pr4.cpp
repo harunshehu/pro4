@@ -53,11 +53,19 @@ float Parate(int ushqimi)
 	return pagesa - cmimi;
 
 }
+void Adresa()
+{
+	string adresa;
+	cout << "Vendosni adresen tuaj: ";
+	cin >> adresa;
+}
 int main()
 {
     int zgjedhja = Food();
 	float kusuri = Parate(zgjedhja);
     cout <<"Kusuri juaj eshte: "<< kusuri<<endl;
+	Adresa();
+	return 0;
 }
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
 // Debug program: F5 or Debug > Start Debugging menu
