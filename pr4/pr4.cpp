@@ -65,6 +65,7 @@ int main()
 	float kusuri = Parate(zgjedhja);
     cout <<"Kusuri juaj eshte: "<< kusuri<<endl;
 	Adresa();
+	cout << "Ju faleminderit per porosine tuaj!" << endl;
 	return 0;
 }
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
