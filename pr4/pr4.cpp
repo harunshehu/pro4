@@ -1,20 +1,15 @@
 #include <iostream>
+#include <string>
 using namespace std;
-
-
-
-
-
-
 
 int Food()
 {
     int zgjedhja1 = 0;
     cout << "Zgjedh ushqimin: " << endl;
-    cout << "1 - Pizza:  5�" << endl;
-    cout << "2 - Burger: 3.5�" << endl;
-    cout << "3 - Doner:  4�" << endl;
-    cout << "4 - Pasta:  6.5�" << endl;
+    cout << "1 - Pizza:  5€" << endl;
+    cout << "2 - Burger: 3.5€" << endl;
+    cout << "3 - Doner:  4€" << endl;
+    cout << "4 - Pasta:  6.5€" << endl;
     if (zgjedhja1 > 4 || zgjedhja1 < 1) {
         while (zgjedhja1 > 4 || zgjedhja1 < 1)
         {
@@ -23,7 +18,6 @@ int Food()
         }
     }
     return zgjedhja1;
-
 }
 float Parate(int ushqimi)
 {
@@ -41,7 +35,7 @@ float Parate(int ushqimi)
 	{
 		cmimi = 4;
 	}
-	else if (ushqimi == 4)
+	else
 	{
 		cmimi = 6.5;
 	}
@@ -56,21 +50,22 @@ float Parate(int ushqimi)
 		}
 	}
 	return pagesa - cmimi;
-
 }
 void Adresa()
 {
 	string adresa;
 	cout << "Vendosni adresen tuaj: ";
-	cin >> adresa;
+	cin.ignore();
+	getline(cin, adresa);
 }
 
 int Vleresimi() {
-    int vleresimi;
-
-    cout << "Shkruani vleresimin: ";
-    cin >> vleresimi;
-
+    int vleresimi = 0;
+    cout << "Shkruani vleresimin(1-5): ";
+	while(vleresimi<1 || vleresimi>5)
+		{
+    	cin >> vleresimi;
+		}
     return vleresimi;
 }
 
@@ -81,10 +76,7 @@ int main()
     cout <<"Kusuri juaj eshte: "<< kusuri<<endl;
 	Adresa();
 	int rezultati = Vleresimi();
-
     cout << "Vleresimi juaj eshte: " << rezultati << endl;
 	cout << "Ju faleminderit per porosine tuaj!" << endl;
-
 	return 0;
-
 }
