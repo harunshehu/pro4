@@ -80,10 +80,11 @@ int main()
 	float kusuri = Parate(zgjedhja);
     cout <<"Kusuri juaj eshte: "<< kusuri<<endl;
 	Adresa();
-	cout << "Ju faleminderit per porosine tuaj!" << endl;
 	int rezultati = Vleresimi();
 
     cout << "Vleresimi juaj eshte: " << rezultati << endl;
+	cout << "Ju faleminderit per porosine tuaj!" << endl;
+
 	return 0;
 
 }
