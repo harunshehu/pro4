@@ -2,14 +2,19 @@
 using namespace std;
 
 
+
+
+
+
+
 int Food()
 {
     int zgjedhja1 = 0;
     cout << "Zgjedh ushqimin: " << endl;
-    cout << "1 - Pizza:  5€" << endl;
-    cout << "2 - Burger: 3.5€" << endl;
-    cout << "3 - Doner:  4€" << endl;
-    cout << "4 - Pasta:  6.5€" << endl;
+    cout << "1 - Pizza:  5ï¿½" << endl;
+    cout << "2 - Burger: 3.5ï¿½" << endl;
+    cout << "3 - Doner:  4ï¿½" << endl;
+    cout << "4 - Pasta:  6.5ï¿½" << endl;
     if (zgjedhja1 > 4 || zgjedhja1 < 1) {
         while (zgjedhja1 > 4 || zgjedhja1 < 1)
         {
@@ -59,6 +64,16 @@ void Adresa()
 	cout << "Vendosni adresen tuaj: ";
 	cin >> adresa;
 }
+
+int Vleresimi() {
+    int vleresimi;
+
+    cout << "Shkruani vleresimin: ";
+    cin >> vleresimi;
+
+    return vleresimi;
+}
+
 int main()
 {
     int zgjedhja = Food();
@@ -66,7 +81,11 @@ int main()
     cout <<"Kusuri juaj eshte: "<< kusuri<<endl;
 	Adresa();
 	cout << "Ju faleminderit per porosine tuaj!" << endl;
+	int rezultati = Vleresimi();
+
+    cout << "Vleresimi juaj eshte: " << rezultati << endl;
 	return 0;
+
 }
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
 // Debug program: F5 or Debug > Start Debugging menu
